@@ -1,0 +1,6 @@
+{
+  "name": "Difficult Personalities Simulator",
+  "description": "An AI-powered training tool for de-escalating aggressive customer scenarios through real-time voice and text simulation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
